@@ -12,7 +12,7 @@ Este repositório foi criado para demonstrar o fluxo de Pull Request no GitHub.
 2. Explore os arquivos
 3. Contribua com melhorias!
 
-## Funçoes uteis
+## Funções úteis
 
 ```python
 def somar(a, b):
